@@ -1,52 +1,55 @@
 # Hi, I'm Sai Kiran 👋
 
-**Computer Science graduate | Python Full-Stack Developer | AI/ML learner**
+**Computer Science graduate (2025) | Python Backend & Full-Stack Developer**
 
-I build practical applications with Python, Flask, React, SQL, and REST APIs while strengthening my foundations in machine learning and data-oriented engineering.
+I build database-driven portfolio applications with Python, FastAPI, Flask, PostgreSQL, MySQL and React. My focus is REST API development, relational data, access control, business workflows and automated testing.
 
-## 🧰 Technical Focus
+**[Visit my developer portfolio →](https://saikiran0563.github.io/)**
 
-**Languages:** Python, JavaScript, SQL, HTML, CSS  
-**Backend:** Flask, REST APIs, SQLAlchemy, JWT  
-**Frontend:** React, Vite, Bootstrap  
-**Database:** MySQL  
-**Data/ML:** NumPy, pandas, Matplotlib, scikit-learn  
-**Tools:** Git, GitHub, Jupyter, VS Code
+## Technical skills
 
-## 🚀 Featured Work
+- **Backend:** Python, FastAPI, Flask, REST APIs, Pydantic, SQLAlchemy, JWT
+- **Databases:** PostgreSQL, MySQL, SQL, Alembic migrations
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Bootstrap
+- **Testing and tools:** Pytest, Git, GitHub Actions, Docker Compose, Playwright, Postman
+- **Learning:** data structures, AWS fundamentals, NumPy, pandas and AI/ML foundations
 
-### Job Application Tracker & Analytics
-A full-stack application for managing job applications, searching and filtering opportunities, and visualizing application progress with dashboard analytics.
+## Featured projects
 
-Stack: React, Flask, MySQL, JWT authentication, REST APIs, Recharts.
+### [StockFlow — Inventory & Order Management](https://github.com/saikiran0563/StockFlow)
 
-→ https://github.com/saikiran0563/Job-Application-Tracker
+B2B inventory and order management with atomic stock reservations, multi-warehouse balances, role-based access control, audit history and CSV exports.
 
-### Task Manager
-A full-stack task management application with user registration/login, protected task APIs, and task CRUD operations.
+**Stack:** FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, Pytest, Docker Compose.
 
-Stack: React, Flask, MySQL, JWT authentication, SQLAlchemy, REST APIs.
+[Application screenshots](https://github.com/saikiran0563/StockFlow/tree/main/docs/screenshots) · [Architecture](https://github.com/saikiran0563/StockFlow/blob/main/docs/architecture.md) · [Passing CI run](https://github.com/saikiran0563/StockFlow/actions/runs/48993205117)
 
-→ https://github.com/saikiran0563/Task-Manager
+Status: v1.1 local portfolio edition; cloud deployment is not configured.
 
-### Python Daily
-Structured Python, REST API, testing, logging, file I/O, and SQL practice organized by week and day, with automated checks through GitHub Actions.
+### [Job Application Tracker & Analytics](https://github.com/saikiran0563/Job-Application-Tracker)
 
-→ https://github.com/saikiran0563/python-daily
+Track applications, search and filter records, and visualize progress through dashboard analytics. Features JWT authentication, user-scoped records, pagination and charts.
 
-## 📚 Current Focus
+**Stack:** Python, Flask, React, MySQL, JWT, Recharts.
 
-- Strengthening Python programming and problem-solving skills
-- Practicing interview-oriented SQL
-- Building and testing REST APIs and backend features
-- Improving full-stack project quality and documentation
-- Developing foundations in pandas, NumPy, and machine learning with scikit-learn
+### [Task Manager](https://github.com/saikiran0563/Task-Manager)
 
-## 🎯 Career Focus
+Task planning with protected CRUD APIs, status and priority filters, due dates, collaboration permissions and activity history.
 
-Open to entry-level opportunities in **Python development, backend development, and full-stack development**, while continuing to build skills in AI/ML.
+**Stack:** Python, Flask, React, MySQL, SQLAlchemy, JWT.
 
-## 🔗 Connect
+## Learning repositories
 
-- GitHub: https://github.com/saikiran0563
-- LinkedIn: https://www.linkedin.com/in/sai-kiran-buska-127866403
+- [Python Daily](https://github.com/saikiran0563/python-daily) — Python, REST APIs, testing, logging, file I/O and SQL.
+- [Python Course Work](https://github.com/saikiran0563/Python-Course-Work) — class exercises, assignments, OOP, NumPy and pandas.
+- [Frontend Learning Lab](https://github.com/saikiran0563/HTML) — HTML, CSS, JavaScript, Bootstrap and responsive practice projects.
+
+## Career focus
+
+Open to entry-level Python developer, backend developer, full-stack developer and software engineering opportunities. My projects demonstrate hands-on learning and are not claims of professional employment.
+
+## Connect
+
+- [Portfolio](https://saikiran0563.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/sai-kiran-buska-127866403)
+- [GitHub](https://github.com/saikiran0563)
