@@ -2,19 +2,29 @@
 
 **Computer Science graduate (2025) | Python Backend & Full-Stack Developer**
 
-I build database-driven portfolio applications with Python, FastAPI, Flask, PostgreSQL, MySQL and React. My focus is REST API development, relational data, access control, business workflows and automated testing.
+I build database-driven portfolio applications with Python, FastAPI, Flask, PostgreSQL, MySQL and React. My focus is REST API development, relational and document data, access control, business workflows and automated testing.
 
 **[Visit my developer portfolio →](https://saikiran0563.github.io/)**
 
 ## Technical skills
 
-- **Backend:** Python, FastAPI, Flask, REST APIs, Pydantic, SQLAlchemy, JWT
-- **Databases:** PostgreSQL, MySQL, SQL, Alembic migrations
-- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Bootstrap
+- **Backend:** Python, FastAPI, Flask, REST APIs, Pydantic, SQLAlchemy, JWT, Node.js, Express, Socket.IO
+- **Databases:** PostgreSQL, MySQL, SQL, Alembic migrations, MongoDB
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Bootstrap, Angular, Ionic React
 - **Testing and tools:** Pytest, Git, GitHub Actions, Docker Compose, Playwright, Postman
 - **Learning:** data structures, AWS fundamentals, NumPy, pandas and AI/ML foundations
 
 ## Featured projects
+
+### [CivicResolve — Community Maintenance Platform](https://github.com/saikiran0563/CivicResolve)
+
+Multi-role community maintenance workflow with citizen, administrator and field worker portals, protected REST APIs, live updates and a Python classification service.
+
+**Stack:** Python, FastAPI, Node.js, Express, MongoDB, React, Angular, Ionic, Socket.IO, Docker Compose.
+
+[Architecture](https://github.com/saikiran0563/CivicResolve/blob/main/docs/ARCHITECTURE.md) · [API](https://github.com/saikiran0563/CivicResolve/blob/main/docs/API.md) · [Verification](https://github.com/saikiran0563/CivicResolve/blob/main/docs/VERIFICATION.md)
+
+Status: v1.0 local portfolio release candidate; automated tests and smoke checks documented. AWS deployment and native APK release are deferred.
 
 ### [StockFlow — Inventory & Order Management](https://github.com/saikiran0563/StockFlow)
 
@@ -51,5 +61,5 @@ Open to entry-level Python developer, backend developer, full-stack developer an
 ## Connect
 
 - [Portfolio](https://saikiran0563.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/sai-kiran-buska-127866403)
+- [LinkedIn](https://www.linkedin.com/in/sai-kiran-buska/)
 - [GitHub](https://github.com/saikiran0563)
