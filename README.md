@@ -22,9 +22,9 @@ Multi-role community maintenance workflow with citizen, administrator and field 
 
 **Stack:** Python, FastAPI, Node.js, Express, MongoDB, React, Angular, Ionic, Socket.IO, Docker Compose.
 
-[Architecture](https://github.com/saikiran0563/CivicResolve/blob/main/docs/ARCHITECTURE.md) · [API](https://github.com/saikiran0563/CivicResolve/blob/main/docs/API.md) · [Verification](https://github.com/saikiran0563/CivicResolve/blob/main/docs/VERIFICATION.md)
+[Architecture](https://github.com/saikiran0563/CivicResolve/blob/main/docs/ARCHITECTURE.md) · [API](https://github.com/saikiran0563/CivicResolve/blob/main/docs/API.md) · [Verification](https://github.com/saikiran0563/CivicResolve/blob/main/docs/VERIFICATION.md) · [Dashboard screenshots](https://github.com/saikiran0563/CivicResolve/blob/main/docs/screenshots/README.md) · [Live-stack CI](https://github.com/saikiran0563/CivicResolve/actions/runs/52260963148)
 
-Status: v1.0 local portfolio release candidate; automated tests and smoke checks documented. AWS deployment and native APK release are deferred.
+Status: v1.0 local portfolio release candidate; automated real-backend, REST, real-time, responsive dashboard and persistence checks passed in CI (synthetic data); human walkthrough pending. AWS deployment and native APK release are deferred.
 
 ### [StockFlow — Inventory & Order Management](https://github.com/saikiran0563/StockFlow)
 
@@ -32,7 +32,7 @@ B2B inventory and order management with atomic stock reservations, multi-warehou
 
 **Stack:** FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, Pytest, Docker Compose.
 
-[Application screenshots](https://github.com/saikiran0563/StockFlow/tree/main/docs/screenshots) · [Architecture](https://github.com/saikiran0563/StockFlow/blob/main/docs/architecture.md) · [Passing CI run](https://github.com/saikiran0563/StockFlow/actions/runs/49346436353)
+[Application screenshots](https://github.com/saikiran0563/StockFlow/tree/main/docs/screenshots) · [Architecture](https://github.com/saikiran0563/StockFlow/blob/main/docs/architecture.md) · [Passing CI run](https://github.com/saikiran0563/StockFlow/actions/runs/52260858258)
 
 Status: v1.1 local portfolio edition; cloud deployment is not configured. [Deployment readiness](https://github.com/saikiran0563/StockFlow/blob/main/docs/deployment.md).
 
