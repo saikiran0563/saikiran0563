@@ -32,9 +32,9 @@ B2B inventory and order management with atomic stock reservations, multi-warehou
 
 **Stack:** FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, Pytest, Docker Compose.
 
-[Application screenshots](https://github.com/saikiran0563/StockFlow/tree/main/docs/screenshots) · [Architecture](https://github.com/saikiran0563/StockFlow/blob/main/docs/architecture.md) · [Passing CI run](https://github.com/saikiran0563/StockFlow/actions/runs/48993205117)
+[Application screenshots](https://github.com/saikiran0563/StockFlow/tree/main/docs/screenshots) · [Architecture](https://github.com/saikiran0563/StockFlow/blob/main/docs/architecture.md) · [Passing CI run](https://github.com/saikiran0563/StockFlow/actions/runs/49346436353)
 
-Status: v1.1 local portfolio edition; cloud deployment is not configured.
+Status: v1.1 local portfolio edition; cloud deployment is not configured. [Deployment readiness](https://github.com/saikiran0563/StockFlow/blob/main/docs/deployment.md).
 
 ### [Job Application Tracker & Analytics](https://github.com/saikiran0563/Job-Application-Tracker)
 
@@ -53,6 +53,8 @@ Task planning with protected CRUD APIs, status and priority filters, due dates, 
 - [Python Daily](https://github.com/saikiran0563/python-daily) — Python, REST APIs, testing, logging, file I/O and SQL.
 - [Python Course Work](https://github.com/saikiran0563/Python-Course-Work) — class exercises, assignments, OOP, NumPy and pandas.
 - [Frontend Learning Lab](https://github.com/saikiran0563/HTML) — HTML, CSS, JavaScript, Bootstrap and responsive practice projects.
+
+For independent interview practice: [Python, DSA, SQL, REST and AWS practice queue](https://github.com/saikiran0563/python-daily/tree/main/Practice_Queue) (unsolved exercises).
 
 ## Career focus
 
